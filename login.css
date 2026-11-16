@@ -1,0 +1,245 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #101010;
+    color: whitesmoke;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px;
+    background-color: #080808;
+}
+
+.logo{
+    color: white;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: bold;
+}
+.logo span{
+    color: #ff5e00;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+.nav a {
+    text-decoration: none;
+    color: #cccccc;
+    font-size: 14px;
+    transition: 0.4s;
+}
+.nav a:hover,
+.nav a.active{
+    color: #ff5e00;
+}
+
+.login-main{
+    display: flex;
+    min-height: 82vh;
+}
+.login-image{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 60px;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.8)),
+    url("gym.jfif")
+center/cover no-repeat;    
+}
+.image-overlay{
+    max-width: 500px;
+}
+.image-overlay h1{
+    font-size: 65px;
+    line-height: 1.1;
+    margin: 20px 0;
+    font-weight: 900;
+}
+.image-overlay h1 span{
+    color: #ff5e00;
+}
+.image-overlay p {
+    color: #cccccc;
+    font-size: 16px;
+    line-height: 1.7;
+}
+.login-section{
+    flex:1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:50px 30px;
+}
+.login-box{
+    width: 100%;
+    max-width: 420px;
+}
+.login-heading{
+    margin-bottom: 35px;
+}
+.login-heading h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+.login-heading p {
+    color: #999999;
+    font-size: 14px;
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 23px;
+
+}
+.form-group label,
+.account-type > label{
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.form-group input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #353535;
+    border-radius: 6px;
+    background-color: #1c1c1c;
+    color: whitesmoke;
+    outline: none;
+    font-size: 14px;
+}
+.form-group input:focus{
+    border-color: #ff5e00;
+}
+.form-group input::placeholder {
+    color: #777777;
+}
+.password-container{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.password-container input {
+    padding-right: 65px;
+}
+.password-container button {
+    position: absolute;
+    right: 12px;
+    background:none;
+    color: #ff5e00;
+    cursor: pointer;    
+    font-weight: bold;
+}
+.account{
+    margin-bottom: 22px;
+}
+.role-options{
+    display: flex;
+    gap: 15px;
+    margin-top: 12px;
+}
+.role{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 13px;
+    background-color: #1c1c1c;
+    border: 1px solid #353535;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.role input{
+    accent-color: #ff5e00;
+}
+.form-options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 27px;
+    font-size: 12px;
+}
+.remember{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #cccccc;
+}
+.remember input {
+    accent-color: #ff5e00;
+}
+.form-options a,
+.register-text a {
+    color: #ff5e00;
+    text-decoration: none;
+}
+.login-btn{
+    width: 100%;
+    padding: 16px;
+    background-color: #ff5e00;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.login-btn:hover {
+    background-color: #db5000;
+    transform: translateY(-5px);
+}
+.register-text{
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #999999;
+}
+footer{
+    background-color: #080808;
+    text-align: center;
+    padding:20px;
+    color: #777777;
+    font-size: 12px;
+}
+@media (max-width: 900px){
+    .login-image{
+        padding: 35px;
+    }
+    .image-overlay h1{
+        font-size: 45px;
+    }
+    .login-section{
+        padding: 35px 20px;
+    }
+    
+}
+@media(max-width:650px){
+    .navbar{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .nav{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+    .login-main{
+        flex-direction: column;
+    }
+    .login-image{
+        min-height: 300px;
+        padding: 35px 25px;
+    }
+    .image-overlay h1{
+        font-size: 42px;
+    }
+    .login-section{
+        padding: 45px 22px;
+    }
+}
