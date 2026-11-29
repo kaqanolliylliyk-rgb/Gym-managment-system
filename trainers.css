@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #101010;
+    color: whitesmoke;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 40px;
+    background-color: #080808;
+    border-bottom: 1px solid #1e1e1e;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff5e00;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #cccccc;
+    font-size: 14px;
+    transition: 0.4s;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: #ff5e00;
+}
+.page-banner {
+    padding: 75px 8% 55px;
+    text-align: center;
+    background: linear-gradient(rgba(8, 8, 8, 0.85), rgba(16, 16, 16, 0.96)),
+                url("gym.jfif") center/cover no-repeat;
+    border-bottom: 1px solid #222222;
+}
+
+.subtitle {
+    color: #ff5e00;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.page-banner h1 {
+    font-size: 54px;
+    font-weight: 900;
+    margin-bottom: 16px;
+}
+
+.page-banner h1 span {
+    color: #ff5e00;
+}
+
+.banner-text {
+    color: #cccccc;
+    font-size: 16px;
+    max-width: 620px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+.trainers-section {
+    padding: 75px 8%;
+}
+.section-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.section-header h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+.section-header h2 span {
+    color: #ff5e00;
+}
+.section-header p {
+    color: #999999;
+    font-size: 15px;
+}
+.trainers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+.trainer-card {
+    background-color: #1c1c1c;
+    border: 1px solid #353535;
+    border-radius: 10px;
+    padding: 35px 28px;
+    text-align: center;
+    transition: 0.3s;
+}
+.trainer-card:hover {
+    border-color: #ff5e00;
+    transform: translateY(-6px);
+}
+.trainer-initials {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 20px;
+    border: 2px solid #ff5e00;
+    border-radius: 50%;
+    color: #ff5e00;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.trainer-card h3 {
+    font-size: 22px;
+    color: white;
+    margin-bottom: 8px;
+}
+.trainer-role {
+    color: #ff5e00;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 14px;
+}
+.trainer-card p {
+    color: #b0b0b0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+.trainer-card .trainer-role {
+    color: #ff5e00;
+}
+.cta-section {
+    padding: 20px 8% 80px;
+    text-align: center;
+}
+.cta-box {
+    background-color: #1c1c1c;
+    border: 1px solid #353535;
+    border-radius: 10px;
+    padding: 60px 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.cta-box h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.cta-box h2 span {
+    color: #ff5e00;
+}
+.cta-box p {
+    color: #cccccc;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+.btn-primary {
+    display: inline-block;
+    padding: 15px 32px;
+    background-color: #ff5e00;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn-primary:hover {
+    background-color: #db5000;
+    transform: translateY(-4px);
+}
+footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 20px;
+    color: #777777;
+    font-size: 12px;
+}
+@media (max-width: 950px) {
+    .trainers-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+    .page-banner h1 {
+        font-size: 38px;
+    }
+    .trainers-grid {
+        grid-template-columns: 1fr;
+    }
+    .cta-box h2 {
+        font-size: 28px;
+    }
+}
