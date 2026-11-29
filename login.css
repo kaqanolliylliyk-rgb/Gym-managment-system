@@ -243,3 +243,8 @@ footer{
         padding: 45px 22px;
     }
 }
+
+.role:has(input:checked){
+    border-color: #ff5e00;
+    color: #ff5e00;
+}
