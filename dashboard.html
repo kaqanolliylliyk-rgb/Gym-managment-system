@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYMZONE - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="home.html" class="logo">
+            GYM<span>ZONE</span>
+        </a>
+
+        <nav>
+            <ul class="nav">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="trainers.html">Trainers</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="login.html">Logout</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <p class="subtitle" id="roleText">MEMBER AREA</p>
+        <h1>WELCOME BACK, <span id="userName">ATHLETE</span></h1>
+        <p class="banner-text">
+            Here is everything you need for today's workout.
+        </p>
+    </section>
+
+    <section class="dashboard-section">
+        <div class="dashboard-grid">
+
+            <div class="dashboard-card">
+                <p class="card-label">YOUR PLAN</p>
+                <h3>PRO</h3>
+                <p>€40 / month. Unlimited classes and 1 free personal session.</p>
+                <a href="membership.html" class="card-link">Change plan</a>
+            </div>
+
+            <div class="dashboard-card">
+                <p class="card-label">YOUR TRAINER</p>
+                <h3>Arben Krasniqi</h3>
+                <p>Strength training. Your next session is on Friday at 18:00.</p>
+                <a href="trainers.html" class="card-link">View trainers</a>
+            </div>
+
+            <div class="dashboard-card">
+                <p class="card-label">THIS MONTH</p>
+                <h3>12 visits</h3>
+                <p>You are on a 3 day streak. Keep it going!</p>
+            </div>
+
+        </div>
+
+        <div class="classes-box">
+            <h2>UPCOMING <span>CLASSES</span></h2>
+
+            <div class="class-item">
+                <div>
+                    <h3>Morning Yoga</h3>
+                    <p>with Era Rexhepi</p>
+                </div>
+                <span class="class-time">Mon 07:00</span>
+            </div>
+
+            <div class="class-item">
+                <div>
+                    <h3>HIIT Cardio</h3>
+                    <p>with Lirije Berisha</p>
+                </div>
+                <span class="class-time">Wed 18:30</span>
+            </div>
+
+            <div class="class-item">
+                <div>
+                    <h3>Functional Training</h3>
+                    <p>with Besnik Hoxha</p>
+                </div>
+                <span class="class-time">Sat 10:00</span>
+            </div>
+        </div>
+
+        <div class="admin-box" id="adminBox">
+            <h2>ADMIN <span>PANEL</span></h2>
+            <div class="admin-stats">
+                <div class="admin-stat">
+                    <h3>500+</h3>
+                    <p>MEMBERS</p>
+                </div>
+                <div class="admin-stat">
+                    <h3>15</h3>
+                    <p>TRAINERS</p>
+                </div>
+                <div class="admin-stat">
+                    <h3>8</h3>
+                    <p>NEW THIS WEEK</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>@ 2026 GYMZONE. All Rights Reserved</p>
+    </footer>
+
+
+</body>
+</html>

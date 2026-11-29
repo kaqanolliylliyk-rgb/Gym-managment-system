@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYMZONE - Admin</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="home.html" class="logo">
+            GYM<span>ZONE</span>
+        </a>
+
+        <nav> 
+            <ul class="nav">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="trainers.html">Trainers</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="admin.html" class="active">Admin</a></li>
+                <li><a href="login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <p class="subtitle">ADMIN AREA</p>
+        <h1>MANAGE <span>GYMZONE</span></h1>
+        <p class="banner-text">
+            Overview of members, trainers, plans and classes.
+        </p>
+    </section>
+
+    <section class="dashboard-section">
+        <div class="dashboard-grid">
+            <div class="dashboard-card">
+                <p class="card-label">TOTAL MEMBERS</p>
+                <h3>500+</h3>
+                <p>8 new members this week.</p>
+            </div>
+
+            <div class="dashboard-card">
+                <p class="card-label">ACTIVE TRAINERS</p>
+                <h3>15</h3>
+                <p>6 are featured on the Trainers page.</p>
+            </div>
+
+            <div class="dashboard-card">
+                <p class="card-label">MONTHLY INCOME</p>
+                <h3>€17,500</h3>
+                <p>Based on current active memberships.</p>
+            </div>
+        </div>
+
+        <div class="classes-box">
+            <h2>UPCOMING <span>CLASSES</span></h2>
+            <p class="classes-note">Group classes and personal sessions coming up, with the number of booked spots.</p>
+
+            <div class="class-item">
+                <div>
+                    <h3>Morning Yoga</h3>
+                    <p>Instructor: Era Rexhepi</p>
+                </div>
+                <div class="class-info">
+                    <span class="class-spots">12 / 15 booked</span>
+                    <span class="class-time">Mon 07:00</span>
+                </div>
+            </div>
+
+            <div class="class-item">
+                <div>
+                    <h3>HIIT Cardio</h3>
+                    <p>Instructor: Lirije Berisha</p>
+                </div>
+                <div class="class-info">
+                    <span class="class-spots class-full">20 / 20 full</span>
+                    <span class="class-time">Wed 18:30</span>
+                </div>
+            </div>
+
+            <div class="class-item">
+                <div>
+                    <h3>Strength Basics</h3>
+                    <p>Instructor: Arben Krasniqi</p>
+                </div>
+                <div class="class-info">
+                    <span class="class-spots">9 / 15 booked</span>
+                    <span class="class-time">Thu 19:00</span>
+                </div>
+            </div>
+
+            <div class="class-item">
+                <div>
+                    <h3>Functional Training</h3>
+                    <p>Instructor: Besnik Hoxha</p>
+                </div>
+                <div class="class-info">
+                    <span class="class-spots">6 / 12 booked</span>
+                    <span class="class-time">Sat 10:00</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="classes-box">
+            <h2>RECENT <span>MEMBERS</span></h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Plan</th>
+                            <th>Trainer</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Fitim Hasani</td>
+                            <td>PRO</td>
+                            <td>Arben Krasniqi</td>
+                            <td class="status-active">Active</td>
+                        </tr>
+                        <tr>
+                            <td>Arta Shala</td>
+                            <td>ELITE</td>
+                            <td>Vesa Morina</td>
+                            <td class="status-active">Active</td>
+                        </tr>
+                        <tr>
+                            <td>Liridon Bytyqi</td>
+                            <td>Basic</td>
+                            <td>None</td>
+                            <td class="status-active">Active</td>
+                        </tr>
+                        <tr>
+                            <td>Blerta Mustafa</td>
+                            <td>PRO</td>
+                            <td>Era Rexhepi</td>
+                            <td class="status-frozen">Frozen</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>@ 2026 GYMZONE. All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

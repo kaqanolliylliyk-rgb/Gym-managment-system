@@ -1,0 +1,50 @@
+.table-wrapper {
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    min-width: 500px;
+}
+th, td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #282828;
+    font-size: 14px;
+}
+th {
+    background-color: #080808;
+    color: whitesmoke;
+    font-size: 15px;
+}
+tbody tr:last-child td {
+    border-bottom: none;
+}
+.status-active {
+    color: #4caf50;
+    font-weight: bold;
+}
+.status-frozen {
+    color: #999999;
+    font-weight: bold;
+}
+.class-info {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.class-spots {
+    color: #4caf50;
+    font-size: 14px;
+    font-weight: bold;
+}
+.class-spots.class-full {
+    color: #ff5e00;
+}
+@media (max-width: 650px) {
+    .class-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+}

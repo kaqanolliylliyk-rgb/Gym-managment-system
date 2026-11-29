@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #101010;
+    color: whitesmoke;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 40px;
+    background-color: #080808;
+    border-bottom: 1px solid #1e1e1e;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff5e00;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #cccccc;
+    font-size: 14px;
+    transition: 0.4s;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: #ff5e00;
+}
+.page-banner {
+    padding: 75px 8% 55px;
+    text-align: center;
+    background: linear-gradient(rgba(8, 8, 8, 0.85), rgba(16, 16, 16, 0.96)),
+                url("gym.jfif") center/cover no-repeat;
+    border-bottom: 1px solid #222222;
+}
+
+.subtitle {
+    color: #ff5e00;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.page-banner h1 {
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 16px;
+}
+
+.page-banner h1 span {
+    color: #ff5e00;
+}
+
+.banner-text {
+    color: #cccccc;
+    font-size: 16px;
+    max-width: 620px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+.dashboard-section {
+    padding: 75px 8%;
+}
+.dashboard-grid {
+    display: flex;
+    gap: 28px;
+    margin-bottom: 50px;
+}
+.dashboard-card {
+    flex: 1;
+    background-color: #1c1c1c;
+    border: 1px solid #353535;
+    border-radius: 10px;
+    padding: 35px 28px;
+    transition: 0.3s;
+}
+.dashboard-card:hover {
+    border-color: #ff5e00;
+    transform: translateY(-6px);
+}
+.card-label {
+    color: #ff5e00;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+.dashboard-card h3 {
+    font-size: 30px;
+    color: white;
+    margin-bottom: 12px;
+}
+.dashboard-card p {
+    color: #b0b0b0;
+    font-size: 15px;
+    line-height: 1.6;
+}
+.dashboard-card .card-label {
+    color: #ff5e00;
+}
+.card-link {
+    display: inline-block;
+    margin-top: 16px;
+    color: #ff5e00;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+.card-link:hover {
+    text-decoration: underline;
+}
+.classes-box,
+.admin-box {
+    background-color: #1c1c1c;
+    border: 1px solid #353535;
+    border-radius: 10px;
+    padding: 35px 28px;
+    margin-bottom: 30px;
+}
+.classes-box h2,
+.admin-box h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+.classes-box h2 span,
+.admin-box h2 span {
+    color: #ff5e00;
+}
+.class-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid #292929;
+}
+.class-item:last-child {
+    border-bottom: none;
+}
+.class-item h3 {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 4px;
+}
+.class-item p {
+    color: #999999;
+    font-size: 14px;
+}
+.class-time {
+    color: #ff5e00;
+    font-weight: bold;
+    font-size: 15px;
+}
+.admin-box {
+    display: none;
+    border-color: #ff5e00;
+}
+.admin-stats {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.admin-stat h3 {
+    font-size: 40px;
+    color: #ff5e00;
+    margin-bottom: 8px;
+}
+.admin-stat p {
+    color: #cccccc;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+}
+footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 20px;
+    color: #777777;
+    font-size: 12px;
+}
+@media (max-width: 900px) {
+    .dashboard-grid {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+    .page-banner h1 {
+        font-size: 32px;
+    }
+    .class-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
