@@ -48,13 +48,16 @@ body {
     color: #ff5e00;
 }
 .page-banner {
-    padding: 75px 8% 55px;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 55px 8%;
     text-align: center;
     background: linear-gradient(rgba(8, 8, 8, 0.85), rgba(16, 16, 16, 0.96)),
                 url("gym.jfif") center/cover no-repeat;
     border-bottom: 1px solid #222222;
 }
-
 .subtitle {
     color: #ff5e00;
     font-weight: bold;
