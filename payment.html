@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYMZONE - Payment</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+
+    <header class="navbar">
+
+        <a href="home.html" class="logo">
+            GYM<span>ZONE</span>
+        </a>
+
+        <nav>
+            <ul class="nav">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="trainers.html">Trainers</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main class="payment-main">
+
+        <div class="payment-heading">
+            <h1>COMPLETE YOUR <span>PAYMENT</span></h1>
+            <p>Join GYMZONE and start your fitness journey today.</p>
+        </div>
+
+        <div class="payment-container">
+
+            <section class="payment-section">
+
+                <h2>Payment Details</h2>
+
+                <p class="section-description">
+                    Enter your information to complete your membership.
+                </p>
+
+                <form id="paymentForm">
+
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname"
+                        placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email"
+                        placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="membership">Membership Plan</label>
+
+                        <select id="membership" required>
+
+                            <option value="25" data-duration="1 Month">
+                                Basic - €25
+                            </option>
+
+                            <option value="40" data-duration="1 Month">
+                                Pro - €40
+                            </option>
+
+                            <option value="65" data-duration="1 Month">
+                                Elite - €65
+                            </option>
+
+                        </select>
+                    </div>
+
+                    <div class="payment-method">
+
+                        <h3>Payment Method</h3>
+
+                        <div class="card-method">
+
+                            <input type="radio" name="payment"
+                            value="card" checked>
+
+                            <span>Credit / Debit Card</span>
+
+                        </div>
+
+                        <div class="card-logos">
+                            <span>VISA</span>
+                            <span>MASTER CARD</span>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cardname">Cardholder Name</label>
+                        <input type="text" id="cardname"
+                        placeholder="Name on card" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cardnumber">Card Number</label>
+                        <input type="text" id="cardnumber"
+                        placeholder="1234 5678 9012 3456"
+                        maxlength="19" required>
+                    </div>
+
+                    <div class="card-details">
+
+                        <div class="form-group">
+                            <label for="expiry">Expiry Date</label>
+                            <input type="text" id="expiry"
+                            placeholder="MM/YY"
+                            maxlength="5" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cvv">CVV</label>
+                            <input type="password" id="cvv"
+                            placeholder="123"
+                            maxlength="4" required>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="pay-btn">
+                        PAY NOW
+                    </button>
+
+                    <p class="secure-text">
+                        Secure payment experience
+                    </p>
+
+                </form>
+
+            </section>
+
+            <aside class="order-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-plan">
+
+                    <h3>GYMZONE MEMBERSHIP</h3>
+
+                    <p>Premium Fitness Access</p>
+
+                    <div class="summary-price">
+                        <span>Total Amount</span>
+                        <h2 id="totalPrice">€25.00</h2>
+                    </div>
+
+                </div>
+
+                <div class="summary-info">
+
+                    <div>
+                        <span>Membership</span>
+                        <span id="planName">Basic</span>
+                    </div>
+
+                    <div>
+                        <span>Duration</span>
+                        <span id="duration">1 Month</span>
+                    </div>
+
+                    <div>
+                        <span>Access</span>
+                        <span>Full Gym</span>
+                    </div>
+
+                    <div class="total">
+                        <span>Total</span>
+                        <span id="finalPrice">€25.00</span>
+                    </div>
+
+                </div>
+
+                <div class="summary-note">
+                    <p>
+                        <strong>IMPORTANT:</strong>
+                        Your membership will be activated
+                        after successful payment.
+                    </p>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>@ 2026 GYMZONE. All Rights Reserved</p>
+    </footer>
+
+    <script src="payment.js"></script>
+
+</body>
+</html>
